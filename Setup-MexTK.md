@@ -10,7 +10,7 @@ This guide describes how to setup and use MexTK for compiling code for the m-ex 
 [.NETFramework v4.7.2](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net472)
 
 
-## Installing devkitPro (PPC):
+## Installing devkitPro (PPC)
 
 * Download and run the most up-to-date devkitPro installer
 	* [https://devkitpro.org/wiki/Getting_Started](https://devkitpro.org/wiki/Getting_Started)
@@ -31,7 +31,7 @@ This guide describes how to setup and use MexTK for compiling code for the m-ex 
 > `/opt/devkitpro/devkitPPC`
 
 
-## Setting Up MexTK:
+## Setting Up MexTK
 
 * Clone or simply download the m-ex system headers to a secure consistent spot.
 	* [https://github.com/akaneia/m-ex](https://github.com/akaneia/m-ex)
@@ -54,7 +54,7 @@ This guide describes how to setup and use MexTK for compiling code for the m-ex 
 
 ![mextk-headers-path](images/t00_mextk4.PNG)
 
-## Using MexTK:
+## Using MexTK
 If setup successfully, you can now run MexTK from command line
 
 Input:
