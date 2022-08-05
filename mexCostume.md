@@ -74,6 +74,17 @@ Now that the AttachBone is set, the accessory will be moved to that joint's posi
 
    ![image](https://user-images.githubusercontent.com/17839618/182993695-d0d77dd8-74b8-4072-a39d-71801006acc1.png)
 
+## Visibility Tables
+We must also define which meshes belong to the high poly model, and which belong to the low poly model. **Note**: if your model does not contain a low poly version of the accessory, use the high poly mesh index in the low poly table.
+
+* Expand the LookupTable node to find the 4 different visibility tables:
+
+   ![NVIDIA_Share_2022-08-05_00-34-30](https://user-images.githubusercontent.com/17839618/183002685-785461fc-68b8-4adf-bdbf-d9d2ad80814b.png)
+
+* Expand each table 3 more times to find the LookupEntry node and adjust **Count** to the number of meshes that belong to this version of the model. After doing so, expand the Entries dropdown with the arrow and begin defining the mesh indices. (If the number of entries does not match the count, click another node and click the LookupEntry node again to refresh it). **Use the high poly model for MetalPoly and set **Count** to 0 for MetalMainModel.**
+
+   ![image](https://user-images.githubusercontent.com/17839618/183002648-d11657e0-975d-4ee9-8101-3a7621e3982b.png)
+
 ## Setting Up Dynamics
 If your accessory model is rigged for physics, you must define the amount of dynamic joints as well as initialize some parameters per joint.
 
