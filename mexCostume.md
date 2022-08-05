@@ -2,7 +2,7 @@
 
 mexCostume is an optional symbol that exists in the fighter costume .dat file. It is an m-ex feature that allows you to add "accessories" to a fighter's model. They are separate from the fighter's models and are attached to the fighter during gameplay. These accessories are unique because they can have dynamic physics applied to them.
 
-mexCostume can also be used to define custom **visibility** and **material lookup tables** (more info to be added later).
+mexCostume can also be used to define custom **visibility** and **material lookup tables** for the fighter's model (more info to be added later).
 
 # Installing Template File
 
