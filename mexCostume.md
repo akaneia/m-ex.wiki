@@ -6,7 +6,7 @@ mexCostume can also be used to define custom **visibility** and **material looku
 
 # Installing Template File
 
-* Download the template mexCostume symbol [here](https://cdn.discordapp.com/attachments/265303000023564288/1004968436834770964/mexCostume.dat).
+* Download the template mexCostume symbol [here](https://cdn.discordapp.com/attachments/265303000023564288/1005026787748761640/mexCostume.dat).
 * Open your fighter costume .dat in HSDRaw.
 * Select Edit->Add Node->From DAT File ↓
 
