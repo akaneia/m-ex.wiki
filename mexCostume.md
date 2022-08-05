@@ -60,19 +60,40 @@ Now that the AttachBone is set, the accessory will be moved to that joint's posi
 
 * Open the accessory model's tab and being manually moving Joint_0 on the accessory to the fighter's joint you selected earlier. This is a tricky process and will require trial and error and slight adjustments.
 
-   ![NVIDIA_Share_2022-08-04_20-17-37](https://user-images.githubusercontent.com/17839618/182976443-fcaf2298-382e-4e1b-b59e-8e507a2f9e05.png)
-   ![image](https://user-images.githubusercontent.com/17839618/182976498-08d56cc0-f25d-40eb-8a92-376e9b1c9b36.png)
+   ![image](https://user-images.githubusercontent.com/17839618/182993677-9c39d671-f5ff-496d-855e-705bb8850dd8.png)
+
 
 * Once the accessory's Joint_0 is at the fighter's joint's position, show all meshes belonging to the fighter.
 
    ![image](https://user-images.githubusercontent.com/17839618/182976659-a7bbe582-4bab-4775-89d7-be34967cac1d.png)
 
 * Select the accessory's Joint_1 and adjust its position, scale and rotation to best line up with the fighter's body
-   ![image](https://user-images.githubusercontent.com/17839618/182976950-f6a954c2-22ed-4c46-99a7-408125b572d2.png)
-   ![image](https://user-images.githubusercontent.com/17839618/182976944-3233c94e-b37f-46d2-8455-c2a01eedb2fa.png)
 
+   ![image](https://user-images.githubusercontent.com/17839618/182993695-d0d77dd8-74b8-4072-a39d-71801006acc1.png)
 
 # Setting Up Dynamics
 If your accessory model is rigged for physics, you must define the amount of dynamic joints as well as initialize some parameters per joint.
-* **TBD**
+
+* Highlight **Array_X_(MEX_CostumeAccessory)** and view the property window. Change **DynamicCount** to the amount of **joint chains** that will behave dynamically. For example, Marths cape is comprised of 3 joint chains:
+
+   ![image](https://user-images.githubusercontent.com/17839618/182996808-462f0d1e-4269-46e2-8352-25b8f8b64198.png)
+
+* Add a DynamicDesc for each **joint chain**:
+
+   ![NVIDIA_Share_2022-08-04_23-41-46](https://user-images.githubusercontent.com/17839618/183000785-fc9a53d4-27f1-4279-a762-f6a8029a8a30.png)
+
+   ![image](https://user-images.githubusercontent.com/17839618/183000658-03f79956-ad2a-43fa-9864-e26eb822d67d.png)
+
+* Set the bone index for each **joint chain**. This will be the first joint in the chain that should **move**:
+
+   ![image](https://user-images.githubusercontent.com/17839618/182998483-5dc37452-a880-443d-b0eb-9361565d6c06.png)
+
+* Add a set of parameters for each joint *that should move* in the chain. **Warning**: These parameter values are largely unresearched, so currently its best to copy values from similar existing dynamic joints (Marth and Ganon's cape, Jigglypuff's bandana, Links cap, etc). Example: 
+
+   ![image](https://user-images.githubusercontent.com/17839618/182999604-617170de-bbbf-4d55-977f-2e500de4e9a8.png)
+
+   ![image](https://user-images.githubusercontent.com/17839618/182999775-b176149b-3aba-472b-bdd9-05c92964b0a6.png)
+
+   ![image](https://user-images.githubusercontent.com/17839618/182999889-7d2a1d84-c688-4caa-be4a-3463ce0ad776.png)
+
  
