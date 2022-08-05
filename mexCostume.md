@@ -16,9 +16,9 @@ mexCostume can also be used to define custom **visibility** and **material looku
 
 ## Preparing Your Model
 1. Ensure your accessory model has **two** joints at the root of the skeleton. 
-   * Joint_0, known as the attach joint, will be attached to the fighter during gameplay. Any edits made to this joint's position, scale, or rotation will not appear in game, as they will be overwritten with the current values of the fighter's joint it is attached to.
-   * Joint_1, known as the offset joint, will be used to **offset** the accessory from Joint_0 (the fighter's position). This is to ensure the accessory sits nicely on the fighters body. 
-   * Example: ↓ (attach joint and offset joint may be in the same position for you, that is fine and will be addressed in the coming steps)
+   * Joint_0, known as the **attach joint**, will be attached to the fighter during gameplay. Any edits made to this joint's position, scale, or rotation will not appear in game, as they will be overwritten with the current values of the fighter's joint it is attached to.
+   * Joint_1, known as the **offset joint**, will be used to **offset** the accessory from Joint_0 (the fighter's position). This is to ensure the accessory sits nicely on the fighters body. 
+   * Example: ↓ (**attach joint** and **offset joint** may be in the same position for you, that is fine and will be addressed in the coming steps)
 
      ![image](https://user-images.githubusercontent.com/17839618/183001671-7d36821a-97a7-49ef-b419-0f783987db06.png)
 
