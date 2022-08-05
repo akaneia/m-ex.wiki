@@ -88,7 +88,7 @@ If your accessory model is rigged for physics, you must define the amount of dyn
 
    ![image](https://user-images.githubusercontent.com/17839618/182998483-5dc37452-a880-443d-b0eb-9361565d6c06.png)
 
-* Add a set of parameters for each joint *that should move* in the chain. **Warning**: These parameter values are largely unresearched, so currently its best to copy values from similar existing dynamic joints (Marth and Ganon's cape, Jigglypuff's bandana, Links cap, etc). Example: 
+* Add a set of parameters for each joint in the chain **that should move**. **Warning**: These parameter values are largely unresearched, so currently its best to copy values from similar existing dynamic joints (Marth and Ganon's cape, Jigglypuff's bandana, Links cap, etc). Example: 
 
    ![image](https://user-images.githubusercontent.com/17839618/182999604-617170de-bbbf-4d55-977f-2e500de4e9a8.png)
 
