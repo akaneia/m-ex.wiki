@@ -46,7 +46,7 @@ Now that the AttachBone is set, the accessory will be moved to that joint's posi
 
    ![ezgif-3-23d2bf55ee](https://user-images.githubusercontent.com/17839618/182974087-295a741b-77aa-42f0-bee0-539c34cbd34e.gif)
 
-* Open the fighter model and the accessory model and select **Render in Viewport** for both: ↓
+* Open the **fighter model** and the **accessory model** and select **Render in Viewport** for both: ↓
 
    ![image](https://user-images.githubusercontent.com/17839618/182974166-bdd006e3-0efd-4b0f-b710-c909a5746619.png)
 
@@ -61,7 +61,7 @@ Now that the AttachBone is set, the accessory will be moved to that joint's posi
    ![image](https://user-images.githubusercontent.com/17839618/182975782-ec949695-603e-46f2-aff5-8ddc23285941.png)
 
 
-* Open the accessory model's tab and being manually moving Joint_0 on the accessory to the fighter's joint you selected earlier. This is a tricky process and will require trial and error and slight adjustments.
+* Open the accessory model's tab and begin manually moving Joint_0 on the accessory to the fighter's joint you selected earlier. This is a tricky process and will require trial and error and slight adjustments.
 
    ![image](https://user-images.githubusercontent.com/17839618/182993677-9c39d671-f5ff-496d-855e-705bb8850dd8.png)
 
