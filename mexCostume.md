@@ -6,28 +6,31 @@ mexCostume can also be used to define custom **visibility** and **material looku
 
 # Installing Template File
 
-* Download the template mexCostume symbol [here](https://cdn.discordapp.com/attachments/265303000023564288/1004898327546056774/mexCostume.dat).
+* Download the template mexCostume symbol [here](https://cdn.discordapp.com/attachments/265303000023564288/1004968436834770964/mexCostume.dat).
 * Open your fighter costume .dat in HSDRaw.
 * Select Edit->Add Node->From DAT File ↓
 
     ![image](https://user-images.githubusercontent.com/17839618/182965666-eaab0854-1d3a-451c-83b7-7439c1a281a4.png)
 
-# Preparing Your Accessory Model
+# Accessory
+
+## Preparing Your Model
 1. Ensure your accessory model has **two** joints at the root of the skeleton. 
    * Joint_0, known as the attach joint, will be attached to the fighter during gameplay. Any edits made to this joint's position, scale, or rotation will not appear in game, as they will be overwritten with the current values of the fighter's joint it is attached to.
    * Joint_1, known as the offset joint, will be used to **offset** the accessory from Joint_0 (the fighter's position). This is to ensure the accessory sits nicely on the fighters body. 
    * Example: ↓ (attach joint and offset joint may be in the same position for you, that is fine and will be addressed in the coming steps)
 
-     ![NVIDIA_Share_2022-08-04_19-11-33](https://user-images.githubusercontent.com/17839618/182970909-e4f24a90-7ba3-4ea7-9379-d04606f4d0f6.png)
+     ![image](https://user-images.githubusercontent.com/17839618/183001671-7d36821a-97a7-49ef-b419-0f783987db06.png)
+
 
 2. Recommended: Include a low poly version of the accessory in the model.
 
-# Adding Your Accessory Model
+## Importing Your Model
 * Import your accessory model onto the RootJoint node. ↓
 
    ![image](https://user-images.githubusercontent.com/17839618/182971443-9d31b69b-52b1-40d7-8e55-926fd351e4c2.png)
 
-# Attaching Your Accessory Model
+## Attaching Your Model
 * Find a suitable joint to attach your accessory to (Hint: Select a joint in the hierarchy to see it's position). It may take some trial an error to see which bone works best for the location of the accessory. **Ensure the joint comes after Joint_4!**
 
    ![image](https://user-images.githubusercontent.com/17839618/182973136-0f31ab37-0e7f-479d-91fa-f80d93419714.png)
@@ -36,7 +39,7 @@ mexCostume can also be used to define custom **visibility** and **material looku
 
    ![image](https://user-images.githubusercontent.com/17839618/182972485-88291c8b-04e1-4fab-a625-37b12716b394.png)
 
-# Offsetting Your Accessory Model
+## Offsetting Your Model
 Now that the AttachBone is set, the accessory will be moved to that joint's position in-game. We are going to emulate that in HSDRaw so we can accurately offset the model.
 
 * Move the viewport tab to the right side of the window: ↓
@@ -71,7 +74,7 @@ Now that the AttachBone is set, the accessory will be moved to that joint's posi
 
    ![image](https://user-images.githubusercontent.com/17839618/182993695-d0d77dd8-74b8-4072-a39d-71801006acc1.png)
 
-# Setting Up Dynamics
+## Setting Up Dynamics
 If your accessory model is rigged for physics, you must define the amount of dynamic joints as well as initialize some parameters per joint.
 
 * Highlight **Array_X_(MEX_CostumeAccessory)** and view the property window. Change **DynamicCount** to the amount of **joint chains** that will behave dynamically. For example, Marths cape is comprised of 3 joint chains:
@@ -96,4 +99,8 @@ If your accessory model is rigged for physics, you must define the amount of dyn
 
    ![image](https://user-images.githubusercontent.com/17839618/182999889-7d2a1d84-c688-4caa-be4a-3463ce0ad776.png)
 
- 
+# Material Lookup
+* **TBD**
+
+# Visibility Lookup
+* **TBD**
