@@ -30,7 +30,7 @@ To begin adding collision to your stage, you must first add a collision group. D
    * **X2, Y2** - affects the position of the second vertex of the line.
    * **DynamicCollision** - will automatically set the CollsionFlag based on the line's slope (e.g. facing up = ground, facing down = ceiling).
    * **CollsionFlag** - defines whether the line is ground (top), wall facing the right (right), wall facing the left (left), or ceiling (bottom).
-   * **Flag** - assigns the line to be passable like a platform (DropThrough), or to be grabbable like a ledge (LedgeGrab). If neither, set this to 0.
+   * **Flag** - sets the line to be passable like a platform (DropThrough), or grabbable like a ledge (LedgeGrab). If neither, set this to 0.
    * **Material** - affects the behavior of the objects that interact with this line (footstep sound/graphic and friction physics).   
 
    To add a new line to the current one, ensure the current line is selected and click the Add button again. This new line's **X1** and **Y1** will be the same as the previous line's **X2** and **Y2**, as they are connected. You should only need to adjust **X2** and **Y2** on the new line.
