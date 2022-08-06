@@ -76,6 +76,11 @@ Each map gobj may contain a model, joint animation, material animation, and coll
 
 It is worth noting that the entire collision group will be be moved directly to the joint's position, so if you wish to **offset** the collision from the joint, you should adjust its position in the collision group.
 
+**IMPORTANT: The number of collision links must be manually updated! Modify the **CollisionLinkCount** value by highlighting the map gobj and going to the Property View**.
+
+![image](https://user-images.githubusercontent.com/17839618/183238219-170b192a-cf71-4f23-bdca-7d0f0687a8fe.png)
+
+
 ## General Points
 **Placeholder**.
 
