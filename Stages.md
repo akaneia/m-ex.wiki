@@ -2,7 +2,7 @@
 The stage file (GrXx.dat) holds all of the stage's assets and parameters. Each are contained in a separate node, detailed below.
 
 ## Collision Data
-The collision data contains every interactable surface on the stage. This includes ground, walls, and ceilings. You may also define what ground is passable (platforms) and what ground can be grabbed (ledges).
+The collision data contains every interactable surface on the stage. This includes ground, walls, and ceilings. You may also define which ground is passable (platforms) and which ground can be grabbed (ledges).
 
 **Note**: It is recommended move the viewport to the side of the window so you are able to view the collision as you make edits.
 
