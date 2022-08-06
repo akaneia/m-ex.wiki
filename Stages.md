@@ -4,13 +4,12 @@ The stage file (GrXx.dat) holds all of the stage's assets and parameters. Each a
 ## Collision Data
 The collision data contains every interactable surface on the stage. This includes ground, walls, and ceilings. You may also define which ground is passable (platforms) and which ground can be grabbed (ledges). To view and modify the collision data, open the **coll_data** node in the stage file.
 
-**Note**: It is recommended move the viewport to the side of the window so you are able to view the collision as you make edits.
+**Note**: It is recommended to move the viewport to the side of the window so you are able to view the collision as you make edits.
 
 ![](https://user-images.githubusercontent.com/17839618/182974087-295a741b-77aa-42f0-bee0-539c34cbd34e.gif)
 
 ### Collision Groups
-#### About:
-Stage collision may be split into multiple groups. This is done for a few reasons:   
+   Stage collision may be split into multiple groups. This is done for a few reasons:   
 1. It helps the game run smoother, as it will only check for collisions with groups the object is in proximity of.
 2. Groups can be linked to joints to allow for moving terrain.
 
@@ -22,8 +21,7 @@ To begin adding collision to your stage, you must first add a collision group. D
 ![image](https://user-images.githubusercontent.com/17839618/183236741-18be0fdf-0cf7-43c3-b576-dca35aaf1b6e.png)
 
 ### Collision Lines
-#### About:
-Stage collision is comprised of many individual lines. These lines connect together and by customizing each line's parameters (detailed below), create a complete and interactable terrain.
+   Stage collision is comprised of many individual lines. These lines connect together and by customizing each line's parameters (detailed below), create a complete and interactable terrain.
 
 #### Adding Collision Lines
 1. To add collision lines, you must first select the group to add it to. Under the Groups tab, highlight the Polygon Group you wish to add collision to and select the Lines tab to begin adding collision lines. **Note**: it is recommended to toggle the **Show All** button off, so you only see the collision for the group you are editing.
@@ -35,7 +33,7 @@ Stage collision is comprised of many individual lines. These lines connect toget
    * **Flag** - assigns the line to be passable like a platform (DropThrough), or to be grabbable like a ledge (LedgeGrab). If neither, set this to 0.
    * **Material** - affects the behavior of the objects that interact with this line (footstep sound/graphic and friction physics).   
 
-   To add a new line to the current one, ensure the current line is highlighted and select the Add button again. This new line's **X1** and **Y1** will be equal to the previous line's **X2** and **Y2**, as they are connected. You should only need to adjust **X2** and **Y2** on the new line.
+   To add a new line to the current one, ensure the current line is selected and click the Add button again. This new line's **X1** and **Y1** will be the same as the previous line's **X2** and **Y2**, as they are connected. You should only need to adjust **X2** and **Y2** on the new line.
  
    **IMPORTANT** - lines **must** be added in a certain direction so they face the right way!
    * **Ground** - left to right.
