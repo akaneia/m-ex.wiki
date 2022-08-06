@@ -21,6 +21,9 @@ To begin adding collision to your stage, you must first add a collision group. D
 
 ![image](https://user-images.githubusercontent.com/17839618/183236741-18be0fdf-0cf7-43c3-b576-dca35aaf1b6e.png)
 
+### Collision Lines
+#### About:
+Stage collision is comprised of many individual lines. These lines connect together and by customizing each line's parameters (detailed below), create a complete interactable terrain.
 
 #### Adding Collision Lines
 1. To add collision lines, you must first select the group to add it to. Under the Groups tab, highlight the Polygon Group you wish to add collision to and select the Lines tab to begin adding collision lines. **Note**: it is recommended to toggle the **Show All** button off, so you only see the collision for the group you are editing.
